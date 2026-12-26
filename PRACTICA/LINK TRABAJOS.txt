@@ -1,0 +1,30 @@
+SIMULACION DE ARDUINO - WOKWI
+https://wokwi.com/
+---------------------------------------------
+
+PC2-robotica
+https://wokwi.com/projects/475281111680610305
+
+PAC MAN
+https://wokwi.com/projects/476808306780290049
+
+MPU 6050
+https://wokwi.com/projects/476383374967888897
+
+PIR
+https://wokwi.com/projects/476380162337383425
+
+Lab 1 Calificado
+https://wokwi.com/projects/476349062838109185
+
+DHT22
+https://wokwi.com/projects/476343061259287553
+
+PC1-CLA
+https://wokwi.com/projects/476156776305886209
+
+LCD 16X2
+https://wokwi.com/projects/475543068926532609
+
+SENSOR_ULTRASONICA
+https://wokwi.com/projects/474358846303685633
